@@ -1,0 +1,53 @@
+# Python virtual environment
+SatQuery/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+frontend/tsconfig.tsbuildinfo
+
+# Model weights — too large for plain GitHub (100MB/file hard limit).
+# See README's Setup section for where to obtain these separately.
+backend/models/weights/
+
+# Training notebooks + their original (now-relocated) checkpoint exports —
+# not needed to run the backend/frontend; kept locally only.
+Hail_Mary/
+Hail_Mary_Final/
+
+# Large raw exports / archives / precomputed feature data
+*.zip
+*.pkl
+*.pth
+*.safetensors
+
+# Demo/test imagery and generated result sets — regenerate locally via the
+# backend/test_*.py scripts rather than versioning them.
+patch_images/
+patch_images_aliased/
+bitemporal_images/
+scratch_cdvqa/
+backend/test_results/
+backend/static/rgb/
+
+# Sample dataframes used for local testing (large CSVs)
+*_sample_dataframe*.csv
+*.parquet
+
+# Local run artifacts
+backend_server.log
+.claude/
+
+# Env files with secrets
+backend/.env
+.env
+.env.local
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
